@@ -1,0 +1,14 @@
+# Büyük model dosyaları (GitHub 100 MB dosya limitini aşıyor)
+*.weights
+*.conv.137
+
+# Arşivler ve yedekler
+*.zip
+Yeni klasör/
+
+# Python
+__pycache__/
+*.pyc
+
+# Darknet klonu (üçüncü parti kod, README'deki adresten klonlanabilir)
+custom_yolo_model/yolov4/
